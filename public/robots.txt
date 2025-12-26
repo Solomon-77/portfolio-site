@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://cyrill.site/sitemap.xml
