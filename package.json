@@ -9,7 +9,10 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "preact": "^10.28.1"
+    "@tailwindcss/vite": "^4.1.18",
+    "preact": "^10.28.1",
+    "preact-iso": "^2.11.1",
+    "tailwindcss": "^4.1.18"
   },
   "devDependencies": {
     "@preact/preset-vite": "^2.10.2",
