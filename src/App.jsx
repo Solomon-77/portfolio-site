@@ -1,7 +1,12 @@
+import { LocationProvider } from "preact-iso"
+import { Layout } from "./components/Layout"
+
 export function App() {
     return (
         <div>
-            <h1>App</h1>
+            <LocationProvider>
+                <Layout />
+            </LocationProvider>
         </div>
     )
 }

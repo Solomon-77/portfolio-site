@@ -1,6 +1,6 @@
 import { hydrate, prerender as ssr } from 'preact-iso'
 import './index.css'
-import { App } from './app.jsx'
+import { App } from './App.jsx'
 
 if (typeof window !== 'undefined') {
     hydrate(<App />, document.getElementById('app'))
@@ -11,7 +11,7 @@ export async function prerender(data) {
 
     return {
         html: `<div id="app">${html}</div>`,
-        links,
+        links, // can add specific routes if not pre-rendering all routes
         head: {
             title: globalThis.title
         }
